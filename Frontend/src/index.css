@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    width: 100%;
+    height: 100%;
+}
+.notes-container{
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+}
+.notes{
+    padding : 20px;
+    background-color: #ddd;
+    border-radius: 10px;
+}
+.note-created-form{
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+}
+.note-created-form input{
+    padding: 5px;
+    border-radius: 2px;
+    border: 1px solid #ddd;
+}
+ button{
+    padding: 5px 20px;
+    margin-right: 5px;
+}
