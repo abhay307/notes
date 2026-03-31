@@ -5,7 +5,7 @@ function App() {
   const [notes, setNotes] = useState([]);
 
   function fetchNotes() {
-    axios.get("http://localhost:3000/api/notes").then((res) => {
+    axios.get("https://notes-w16l.onrender.com/api/notes").then((res) => {
       setNotes(res.data.note);
     });
   }
@@ -22,7 +22,7 @@ function App() {
     const { title, description } = e.target.elements;
     console.log(title.value, description.value);
     axios
-      .post("http://localhost:3000/api/notes", {
+      .post("https://notes-w16l.onrender.com/api/notes", {
         title: title.value,
         description: description.value,
       })
@@ -36,7 +36,7 @@ function App() {
 
   /*------------delete note ---------------- */
   function handleDelteNote(noteId){
-    axios.delete("http://localhost:3000/api/notes/"+noteId)
+    axios.delete("https://notes-w16l.onrender.com/api/notes/"+noteId)
     .then(res=>{
       console.log(res.data)
       fetchNotes()
@@ -47,7 +47,7 @@ function App() {
   function updateNote(noteId){
     let newDs = prompt("enter new description : ")
     if(!newDs) return;
-    axios.patch('http://localhost:3000/api/notes/'+noteId,{
+    axios.patch('https://notes-w16l.onrender.com/api/notes/'+noteId,{
       description : newDs
     })
     .then(res=>{
